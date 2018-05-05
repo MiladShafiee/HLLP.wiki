@@ -26,3 +26,5 @@ Following, a part of code is shown for turning the elbow joint.
         }
         return true;
     }`
+As you see in this code, in a for loop each body joint stored in the "joint" variable. After that, for "i==9"
+which means the right elbow, a constant assigned to its "u" parameter.  
