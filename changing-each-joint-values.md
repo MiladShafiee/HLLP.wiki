@@ -1,5 +1,6 @@
 ###  In the name of God
 In this document, we talk about changing each joint values inside of "/sample/SimpleController/SR1Minimum.cpp".
+Each joint has two main parameters: "q" and "u". "q" is the joint angle and "u" is the applied torque.
 For changing each joint initial value, there is a method named "Initialize" in every class. In this method, 
 all the required
 parameters are read from the main wrl file and stored in a Bodyptr object (for example ioBody). This ioBody contains 
@@ -26,5 +27,4 @@ Following, a part of code is shown for turning the elbow joint.
         }
         return true;
     }`
-As you see in this code, in a for loop each body joint stored in the "joint" variable. After that, for "i==9"
-which means the right elbow, a constant assigned to its "u" parameter.  
+As you see in this code, in a for loop each body joint stored in the "joint" variable. For joints other than elbow, there is a PD controller in which every joint angle compared to a reference value (in our example these reference values are the initial conditions of the joints). After that, for "i==9" which means the right elbow, a constant torque is applied to it.
