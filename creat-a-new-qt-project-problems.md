@@ -1,0 +1,1 @@
+shared_ptr error -> add config+=c++11 into .pro file
