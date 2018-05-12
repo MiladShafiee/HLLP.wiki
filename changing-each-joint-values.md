@@ -8,7 +8,8 @@ the body joints as a vector of Linkptr. This Linkptr has a parameter named "q" i
 This class also has a memeber named "u" which represents the control signal value.
 Following, a part of code is shown for turning the elbow joint.
 
-`virtual bool control() override
+```  ruby
+virtual bool control() override
     {
 
         for(int i=0; i < ioBody->numJoints(); ++i){
@@ -26,5 +27,6 @@ Following, a part of code is shown for turning the elbow joint.
         	}
         }
         return true;
-    }`
+    }  
+```
 As you see in this code, in a for loop each body joint stored in the "joint" variable. For joints other than elbow, there is a PD controller in which every joint angle compared to a reference value (in our example these reference values are the initial conditions of the joints). After that, for "i==9" which means the right elbow, a constant torque is applied to it.
