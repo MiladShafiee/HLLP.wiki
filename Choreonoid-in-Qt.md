@@ -15,9 +15,10 @@ Qt5Network_DIR: /home/elec/Qt5.5.0/5.5/gcc_64/lib/cmake/Qt5Network
 Qt5OpenGL_DIR:  /home/elec/Qt5.5.0/5.5/gcc_64/lib/cmake/Qt5OpenGL
 Qt5Widgets_DIR: /home/elec/Qt5.5.0/5.5/gcc_64/lib/cmake/Qt5Widgets 
 Qt5X11Extras_DIR: /home/elec/Qt5.5.0/5.5/gcc_64/lib/cmake/Qt5X11Extras 
-[/Pics/1.png]
-[/Pics/2.png]
-[/Pics/3.png]
-[/Pics/4.png]
+
+![Test](https://github.com/MiladShafiee/HLLP/blob/master/Pics/1.png)
+![Test](https://github.com/MiladShafiee/HLLP/blob/master/Pics/2.png)
+![Test](https://github.com/MiladShafiee/HLLP/blob/master/Pics/3.png)
+![Test](https://github.com/MiladShafiee/HLLP/blob/master/Pics/4.png)
 after that press 'c' and then press 'g' twice. Now, it is ready to be used in Qt. To do so,
 in Qt IDE, File-> Open File or Project and select "CMakeLists.txt" and then build the project.
