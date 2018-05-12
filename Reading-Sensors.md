@@ -15,7 +15,7 @@ dv is for accelaration sensor. For example for force sensor, we can use the foll
 Vector3 dv = ForceSensor->f();  
 Following is an example code, 
  
-```ruby
+```cpp
 /**
    Sample walking motion controller for the SR1 robot model.
    This program was ported from the "SamplePD" sample of OpenHRP3.
