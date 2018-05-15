@@ -31,4 +31,23 @@ The first method is used to initialize the controller parameters based on retrie
 
     Returns the current time. Given in seconds. At the start of the simulation, the time is 0.
 ```  
-The "body" contains body model information. It keeps the joints and devices attached to the robot.
+The "body" contains body model information. It keeps the joints and devices attached to the robot. Rigid bodies in the robot represented by the Link class objects. The joint class has 4 main methods as follow,
+```
+
+    double& q()
+
+    Returns a reference to a joint displacement value. Works with JOINT_ANGLE, JOINT_DISPLACEMENT. Units are [rad] or [m].
+
+    double& dq()
+
+    Returns a reference to a joint velocity value. Works with JOINT_VELOCITY. Units are [rad/s] or [m/s].
+
+    double& ddq()
+
+    Returns a reference to a joint velocity value. Works with JOINT_ACCELERATION. Units are [rad/s^2] or [m/s^2].
+
+    double& u()
+
+    Returns a reference to a joint torque (translation) value. Works with JOINT_TORQUE and JOINT_FORCE. Units are [N, m] or [N].
+```  
+These variables are input and output. However, which value is treated as an actuator command value and which is read as input varies by the type of actuator and control method.
