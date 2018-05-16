@@ -50,4 +50,14 @@ The "body" contains body model information. It keeps the joints and devices atta
 
     Returns a reference to a joint torque (translation) value. Works with JOINT_TORQUE and JOINT_FORCE. Units are [N, m] or [N].
 ```  
-These variables are input and output. However, which value is treated as an actuator command value and which is read as input varies by the type of actuator and control method.
+These variables are input and output. However, which value is treated as an actuator command value and which is read as input varies by the type of actuator and control method. We can set which state of joint could be used as a command value. Following are the actuation modes,  
+```
+NO_ACTUATION   	 
+JOINT_EFFORT
+JOINT_FORCE
+JOINT_TORQUE
+JOINT_DISPLACEMENT
+JOINT_ANGLE
+JOINT_VELOCITY
+JOINT_SURFACE_VELOCITY
+```  
