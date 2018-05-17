@@ -1,0 +1,2 @@
+In the name of God  
+Choreonoid has an example named "SR1WalkPush" in which a python code is used to exert force in t=1s on a humanoid robot. In this page, we want to describe how to implement this code in c++. "SimulatorItem" is class which handles the simulation behaviour. This class has method which exert force on a specific link of a body. This mehtod is "setExternalForce". 
