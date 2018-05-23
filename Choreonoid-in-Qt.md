@@ -21,4 +21,6 @@ Qt5X11Extras_DIR: /home/elec/Qt5.5.0/5.5/gcc_64/lib/cmake/Qt5X11Extras
 ![Test](https://github.com/MiladShafiee/HLLP/blob/master/Pics/3.png)
 ![Test](https://github.com/MiladShafiee/HLLP/blob/master/Pics/4.png)
 after that press 'c' and then press 'g' twice. Now, it is ready to be used in Qt. To do so,
-in Qt IDE, File-> Open File or Project and select "CMakeLists.txt" and then build the project.
+in Qt IDE, File-> Open File or Project and select "CMakeLists.txt" and then build the project.  
+There is an important point here, whenever you change any CMakeLists.txt in the project, you should Run CMake in the Qt IDE. To do so, you need to add CMake,  go to Tools->Options and in the "Build and Run"->CMake add "/usr/bin/cmake" inside the Executable field (shown in the following figure),  
+![Test](https://github.com/MiladShafiee/HLLP/blob/master/Pics/5.png)
